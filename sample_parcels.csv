@@ -1,0 +1,7 @@
+parcel_id,destination,weight_kg,priority_1_to_5,deadline_day,value
+P101,Sector 14,4,5,2,40
+P102,Cyber City,6,4,1,50
+P103,Sohna Road,5,3,3,35
+P104,Golf Course,3,5,1,45
+P105,Palam Vihar,7,2,4,30
+P106,Sector 14,2,4,2,25
